@@ -1,0 +1,27 @@
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f8fafc; /* slate-50 */
+}
+.hero-bg {
+  /* Mengembalikan gambar latar dengan teks SYRAVI PARFUM dan warna emas baru */
+  background-image: url("https://placehold.co/1920x1080/262626/ccad33?text=SYRAVI+PARFUM");
+
+  /* 'contain' akan memastikan seluruh gambar (termasuk teks) terlihat, 
+      tidak terpotong di layar HP.
+    */
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* Memberi warna latar belakang hitam untuk mengisi ruang kosong di sisi gambar */
+  background-color: #262626;
+}
+.section-fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+.section-fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
